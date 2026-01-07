@@ -1,0 +1,11 @@
+sample_id,program,project,analyte
+SMP001,Genomics,ProjectA,DNA
+SMP002,Genomics,ProjectA,RNA
+SMP003,Proteomics,ProjectB,Protein
+SMP004,Metabolomics,ProjectC,Metabolite
+SMP005,Genomics,ProjectB,DNA
+SMP006,Proteomics,ProjectC,Protein
+SMP007,Metabolomics,ProjectA,Metabolite
+SMP008,Genomics,ProjectC,RNA
+SMP009,Proteomics,ProjectB,Protein
+SMP010,Metabolomics,ProjectB,Metabolite

@@ -1,0 +1,51 @@
+sample_id,program,project,analyte
+IM1001,Immunology,IMM-BMK-101,IL-6
+IM1002,Immunology,IMM-BMK-101,IL-6
+IM1003,Immunology,IMM-BMK-101,IL-6
+IM1004,Immunology,IMM-BMK-101,IL-6
+IM1005,Immunology,IMM-BMK-101,IL-6
+IM1006,Immunology,IMM-BMK-101,IL-6
+IM1007,Immunology,IMM-BMK-101,IL-6
+IM1008,Immunology,IMM-BMK-101,IL-6
+IM1009,Immunology,IMM-BMK-101,IL-6
+IM1010,Immunology,IMM-BMK-101,IL-6
+IM2001,Immunology,IMM-BMK-102,TNF-Alpha
+IM2002,Immunology,IMM-BMK-102,TNF-Alpha
+IM2003,Immunology,IMM-BMK-102,TNF-Alpha
+IM2004,Immunology,IMM-BMK-102,TNF-Alpha
+IM2005,Immunology,IMM-BMK-102,TNF-Alpha
+IM2006,Immunology,IMM-BMK-102,TNF-Alpha
+IM2007,Immunology,IMM-BMK-102,TNF-Alpha
+IM2008,Immunology,IMM-BMK-102,TNF-Alpha
+IM2009,Immunology,IMM-BMK-102,TNF-Alpha
+IM2010,Immunology,IMM-BMK-102,TNF-Alpha
+IM3001,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3002,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3003,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3004,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3005,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3006,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3007,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3008,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3009,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM3010,Autoimmune,IMM-ADA-301,Anti-Drug Antibody
+IM4001,Rheumatology,IMM-PK-401,Methotrexate
+IM4002,Rheumatology,IMM-PK-401,Methotrexate
+IM4003,Rheumatology,IMM-PK-401,Methotrexate
+IM4004,Rheumatology,IMM-PK-401,Methotrexate
+IM4005,Rheumatology,IMM-PK-401,Methotrexate
+IM4006,Rheumatology,IMM-PK-401,Methotrexate
+IM4007,Rheumatology,IMM-PK-401,Methotrexate
+IM4008,Rheumatology,IMM-PK-401,Methotrexate
+IM4009,Rheumatology,IMM-PK-401,Methotrexate
+IM4010,Rheumatology,IMM-PK-401,Methotrexate
+IM5001,Immunology,IMM-BMK-103,CRP
+IM5002,Immunology,IMM-BMK-103,CRP
+IM5003,Immunology,IMM-BMK-103,CRP
+IM5004,Immunology,IMM-BMK-103,CRP
+IM5005,Immunology,IMM-BMK-103,CRP
+IM5006,Immunology,IMM-BMK-103,CRP
+IM5007,Immunology,IMM-BMK-103,CRP
+IM5008,Immunology,IMM-BMK-103,CRP
+IM5009,Immunology,IMM-BMK-103,CRP
+IM5010,Immunology,IMM-BMK-103,CRP
