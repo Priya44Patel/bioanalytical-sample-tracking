@@ -23,27 +23,6 @@ View dashboard and metrics
 
 Secure password hashing using passlib
 
-🧪 Sample Lifecycle
-
-Program → Project → Sample hierarchy
-
-Sample statuses:
-
-RECEIVED
-
-ANALYZED
-
-❄️ Freeze–Thaw Tracking (Inspection-Safe Logic)
-
-Freeze–thaw count is driven only by analysis events:
-
-Scenario	Freeze–Thaw Count
-Sample analyzed first time	1
-Sample re-analyzed	+1
-Page refresh / rerun	No change
-Dashboard view	No change
-
-This mirrors real bioanalytical handling and prevents accidental over-counting.
 
 📊 Dashboard
 
@@ -51,7 +30,7 @@ Live metrics:
 
 Total samples
 
-Received samples
+Pending analysis samples
 
 Analyzed samples
 
@@ -61,26 +40,10 @@ Filter samples by Project
 
 Download CSVs:
 
-Received samples
+Pending Analysis samples
 
 Analyzed samples
 
-Table index starts from 1 (lab-friendly)
-
-📁 CSV-Driven Workflow
-Sample Receipt CSV (Admin)
-sample_id,program,project,analyte
-SMP001,Genomics,ProjectA,DNA
-SMP002,Genomics,ProjectA,RNA
-
-Analyzed Samples CSV (Analyst)
-sample_id
-SMP001
-SMP001
-SMP002
-
-
-Each appearance of a sample in the analysis CSV represents one analysis event.
 
 🛠 Tech Stack
 
